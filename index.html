@@ -1,0 +1,466 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>SUIT MEMO גל</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<script>document.documentElement.lang="he";document.documentElement.dir="rtl";</script>
+<meta name="claude:search" content="Landing page for SUIT MEMO, a meeting-capture and case-summary service built for law firms. A full-screen film opens the page, followed by practice-area examples, a four-step walkthrough, the device, product screens, pricing, questions and a demo request form. Ivory and navy with brass accents and light sans-serif headings, in Hebrew.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Heebo:wght@300;400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="law.css?v=1540">
+
+<!-- Shared drawings: the SUIT Dot card and the back of a phone. Proportions follow the supplier photos; exact dimensions still to be measured on the real unit. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="mat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b1c1d"/><stop offset="1" stop-color="#0b0c0c"/></linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2c2d"/><stop offset=".45" stop-color="#0d0e0f"/><stop offset="1" stop-color="#060707"/></linearGradient>
+    <linearGradient id="phoneBack" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34363a"/><stop offset="1" stop-color="#1f2124"/></linearGradient>
+    <symbol id="dot" viewBox="0 0 100 158">
+      <rect x=".75" y=".75" width="98.5" height="156.5" rx="9" fill="url(#mat)" stroke="#3a3c3c" stroke-width="1.5"/>
+      <rect x="5" y="5" width="90" height="29" rx="6" fill="url(#gloss)" stroke="#45474a" stroke-width=".8"/>
+      <image href="assets/suit-mark.png" x="42.5" y="8.5" width="15" height="19.5"/>
+      <rect x="80" y="11" width="8" height="17" rx="3" fill="#08090a" stroke="#5a5c5e" stroke-width=".8"/>
+      <text x="50" y="98" text-anchor="middle" font-family="Montserrat, Arial, sans-serif" font-weight="600" font-size="13" letter-spacing="3" fill="#d5b77c">SUIT</text>
+    </symbol>
+    <symbol id="phone" viewBox="0 0 120 247">
+      <rect x="1" y="1" width="118" height="245" rx="19" fill="url(#phoneBack)" stroke="#4a4d51" stroke-width="1.5"/>
+      <rect x="9" y="9" width="52" height="52" rx="13" fill="#26282b" stroke="#45484c" stroke-width="1"/>
+      <circle cx="23" cy="23" r="9" fill="#0d0e10" stroke="#55585c"/><circle cx="23" cy="47" r="9" fill="#0d0e10" stroke="#55585c"/><circle cx="47" cy="35" r="9" fill="#0d0e10" stroke="#55585c"/>
+    </symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#how">דילוג לתוכן</a>
+<header class="site">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="SUIT MEMO, לראש העמוד"><img src="assets/suit-mark.png" alt="" width="30" height="39"><span dir="ltr">SUIT <b>MEMO</b></span></a>
+    <nav aria-label="ניווט ראשי">
+      <a href="#practice">בכל פגישה</a><a href="#how">איך זה עובד</a><a href="#device">המכשיר</a><a href="#toolsOld">כלי העבודה</a><a href="#security">חיסיון ואבטחה</a><a href="#pricing">תמחור</a>
+    </nav>
+    <a class="btn sm" href="#demo">בקשת הדגמה</a>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. Hero -->
+  <section class="hero">
+    <figure class="heroVisual">
+      <video class="heroFilm" id="heroFilm" muted loop playsinline preload="metadata" poster="assets/hero-desk-poster.jpg" aria-label="סרטון: טלפון מצלצל על שולחן של עורך דין, SUIT Dot נצמד במגנט לגב הטלפון, דמות עורך דין מדברת בטלפון והשיחה נקלטת, ועל מסך המחשב נבנה סיכום השיחה שעורך הדין מאשר ומפרסם לתיק">
+        <source media="(max-width:819px)" src="video/hero-mob.webm" type="video/webm">
+        <source media="(max-width:819px)" src="video/hero-mob.mp4" type="video/mp4">
+        <source src="video/hero-desk.webm" type="video/webm">
+        <source src="video/hero-desk.mp4" type="video/mp4">
+      </video>
+      <button type="button" id="filmToggle" class="ghost filmToggle" aria-pressed="false">עצירה</button>
+      <button type="button" id="filmPlay" class="ghost filmToggle filmPlay" aria-label="צפייה בסרט המלא עם קול"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg>הסרט המלא</button>
+    </figure>
+    <div class="wrap heroGrid">
+      <div class="heroText">
+        <div class="label">נבנתה על ידי עורכי דין. בשביל עורכי דין.</div>
+        <h1><span class="ln">אף מילה</span> <span class="ln">לא הולכת <em>לאיבוד.</em></span></h1>
+        <p class="heroSub">SUIT Dot נצמד במגנט לגב הטלפון ומקליט את הפגישה. SUIT MEMO הופכת אותה לסיכום לתיק, ושום דבר לא יוצא ממנו בלי אישורך.</p>
+        <div class="ctaRow"><a class="btn heroBtn" href="#demo">בקשת הדגמה</a><a class="quiet" href="#how">איך זה עובד <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v10.5M3.5 8.8 8 13.2l4.5-4.4"/></svg></a></div>
+        <ul class="trust"><li>לעורכי דין ולמשרדי עורכי דין</li><li>בנויה סביב חיסיון עו״ד–לקוח</li><li>אתה מאשר כל מילה</li></ul>
+      </div>
+    </div>
+  </section>
+  <dialog id="filmBox" class="filmBox" aria-label="הסרט המלא">
+    <button type="button" id="filmClose" class="ghost filmClose">סגירה ✕</button>
+    <video id="filmFull" controls loop playsinline preload="none" poster="assets/hero-desk-poster.jpg">
+      <source src="video/hero-desk.webm" type="video/webm">
+      <source src="video/hero-desk.mp4" type="video/mp4">
+    </video>
+  </dialog>
+
+  <!-- Practice areas: one card per field, each with the kind of sentence a client says there -->
+  <section id="practice">
+    <div class="wrap">
+      <div class="label">בכל רגע של העבודה</div>
+      <h2>שותף שקט לכל פגישה.</h2>
+      <p class="intro">אתה מקשיב ללקוח. SUIT דואגת לכל השאר, והכול נשאר בתיק ובשליטתך.</p>
+      <div class="pnav"><button type="button" class="pprev" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button><button type="button" class="pnext" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button></div>
+      <div class="areas">
+        <article class="area"><img class="aimg" src="assets/use-1.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="aname">זמן</span><button type="button" class="atog" aria-label="פתיחה"></button><h3>בלי מזכרים<br>בערב.</h3><p>הסיכום של כל פגישה נכתב בשבילך. מה שנשאר לך הוא לבדוק ולאשר.</p></article>
+        <article class="area"><img class="aimg" src="assets/use-2.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="aname">דיוק</span><button type="button" class="atog" aria-label="פתיחה"></button><h3>במילים<br>של הלקוח.</h3><p>כל הנחיה וכל הסכמה נשמרות כפי שנאמרו, וכל פרק בסיכום מפנה למקום שלו בתמלול.</p></article>
+        <article class="area"><img class="aimg" src="assets/use-3.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="aname">חיסיון</span><button type="button" class="atog" aria-label="פתיחה"></button><h3>התיק נשאר<br>אצלך.</h3><p>שום דבר לא נכנס לתיק ולא יוצא ממנו בלי החלטה של עורך הדין.</p></article>
+        <article class="area"><img class="aimg" src="assets/use-4.jpg" alt="" loading="lazy" onerror="this.remove()"><span class="aname">במשרד</span><button type="button" class="atog" aria-label="פתיחה"></button><h3>כל הצוות יודע מה סוכם</h3><p>סיכומים מאושרים נכנסים לתיק המשותף, לפי הרשאות שהמשרד קובע.</p></article>
+      </div>
+      <small class="flag">תמונות להמחשה</small>
+      <script>{const cards=[...document.querySelectorAll('#practice .area')],track=document.querySelector('#practice .areas');const cur=()=>Math.max(0,cards.findIndex(c=>c.classList.contains('open')));const go=d=>{const n=(cur()+d+cards.length)%cards.length;cards[n].click();setTimeout(()=>{const c=cards[n];const tr=track.getBoundingClientRect(),cr=c.getBoundingClientRect();track.scrollBy({left:(cr.left+cr.width/2)-(tr.left+tr.width/2),behavior:'smooth'})},60)};document.querySelector('#practice .pnext').addEventListener('click',()=>go(1));document.querySelector('#practice .pprev').addEventListener('click',()=>go(-1));}</script>
+      <script>{const cards=[...document.querySelectorAll('#practice .area')];const set=i=>cards.forEach((c,k)=>{const on=k===i;c.classList.toggle('open',on);const b=c.querySelector('.atog');if(b){b.setAttribute('aria-expanded',String(on));b.setAttribute('aria-label',on?'סגירה':'פתיחה');}});cards.forEach((c,i)=>c.addEventListener('click',()=>set(i)));set(0);}</script>
+    </div>
+  </section>
+
+  <!-- 2. How it works: one client sentence, from the meeting to the case file -->
+  <section id="howOld" class="band" hidden>
+    <div class="wrap">
+      <div class="label">איך זה עובד</div>
+      <h2>משפט אחד, מהפגישה לתיק.</h2>
+      <p class="intro">נעקוב אחרי משפט אחד שהלקוח אומר בפגישה. ארבעה שלבים, ובכל אחד מהם ברור איפה המידע ומי מחליט עליו.</p>
+      <ol class="flow" id="flow">
+        <li class="fstep">
+          <div class="fviz" aria-hidden="true">
+            <div class="fprod">
+              <div class="mount"><svg class="phoneSvg" viewBox="0 0 120 247"><use href="#phone"/></svg><svg class="cardSvg" viewBox="0 0 100 158"><use href="#dot"/></svg><span class="ring"></span></div>
+              <span class="callout c1"><i></i>כפתור הקלטה</span>
+              <span class="callout c2">מגנט<i></i></span>
+              <span class="callout c3">פרופיל דק<i></i></span>
+            </div>
+          </div>
+          <svg class="farrow" viewBox="0 0 44 12" aria-hidden="true"><path class="fl" d="M44 6H4"/><path d="M9 1 4 6l5 5"/></svg>
+          <div class="ftext"><div class="fbar"><i></i></div><span class="fnum">01</span><h3>נצמד</h3><div class="fdesc"><p>מצמידים את SUIT Dot במגנט לגב הטלפון. הוא דק כמו כרטיס, ונכנס איתו לכיס הז'קט.</p></div></div>
+        </li>
+        <li class="fstep">
+          <div class="fviz" aria-hidden="true">
+            <div class="fcap">
+              <span class="fwho">הלקוח, בפגישה</span>
+              <p class="fquote">״הם טוענים לקיזוז, אבל לא הציגו שום אסמכתא.״</p>
+              <div class="wave" id="wave"></div>
+              <div class="rec"><b></b><span dir="ltr">REC · <span id="recTime">00:00</span></span></div>
+            </div>
+          </div>
+          <svg class="farrow" viewBox="0 0 44 12" aria-hidden="true"><path class="fl" d="M44 6H4"/><path d="M9 1 4 6l5 5"/></svg>
+          <div class="ftext"><div class="fbar"><i></i></div><span class="fnum">02</span><h3>לוכד</h3><div class="fdesc"><p>לוחצים על הכפתור בפס העליון, והכרטיס מקליט את הפגישה. עותק נשמר גם בזיכרון של המכשיר.</p><small class="flag">טיוטה · הפעלה בכפתור לאימות ביחידה של SUIT</small></div></div>
+        </li>
+        <li class="fstep">
+          <div class="fviz" aria-hidden="true">
+            <article class="fdoc">
+              <header><b>יתרת התמורה וטענת הקיזוז</b><span class="chip">טיוטה</span></header>
+              <h4>טענת הקיזוז</h4>
+              <p><mark>ארבל העלתה טענת קיזוז. לא הוצג פירוט המסביר את בסיס הטענה.</mark></p>
+              <div class="ts"><span dir="ltr">18:04</span><span dir="ltr">18:42</span></div>
+              <h4>המשך הטיפול</h4>
+              <i class="sk" style="--w:94%"></i>
+              <i class="sk" style="--w:62%"></i>
+            </article>
+          </div>
+          <svg class="farrow" viewBox="0 0 44 12" aria-hidden="true"><path class="fl" d="M44 6H4"/><path d="M9 1 4 6l5 5"/></svg>
+          <div class="ftext"><div class="fbar"><i></i></div><span class="fnum">03</span><h3>טיוטה</h3><div class="fdesc"><p>אחרי הפגישה ההקלטה עוברת לאפליקציה. SUIT MEMO מכינה סיכום עם הנחיות הלקוח, ההסכמות והמשימות להמשך.</p></div></div>
+        </li>
+        <li class="fstep">
+          <div class="fviz">
+            <div class="fapp">
+              <b class="ftitle">בדיקה ואישור</b>
+              <span class="fsub">לוי נ׳ קבוצת ארבל · תיק 26-121 · תיק בדיוני</span>
+              <p class="status" id="approval" role="status">ממתינה לאישור</p>
+              <button type="button" class="fok" id="approve">אשר ופרסם לתיק</button>
+              <small class="fnote">לפורטל לא יישלח דבר בפעולה זו.</small>
+            </div>
+          </div>
+          <div class="ftext"><div class="fbar"><i></i></div><span class="fnum">04</span><h3>אתה מאשר</h3><div class="fdesc"><p>אתה בודק, עורך ומאשר לתיק. שיתוף עם הלקוח הוא החלטה נפרדת: מה לשלוח, למי ובאיזה ערוץ.</p></div></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- How it works: three steps, one picture and one line each -->
+  <section id="howIcons" hidden>
+    <div class="wrap">
+      <div class="label">איך זה עובד</div>
+      <h2>מהפגישה לתיק, בשלושה צעדים.</h2>
+      <ol class="steps3">
+        <li><figure class="ic" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e7c1"/><stop offset=".55" stop-color="#d4b06a"/><stop offset="1" stop-color="#9c7a3c"/></linearGradient></defs><rect x="20" y="5" width="24" height="54" rx="6" fill="#d9bf8c12"/><circle cx="27" cy="11" r="2.2"/><rect x="24.5" y="21" width="15" height="24" rx="2.5" fill="url(#gold)" stroke="none"/><rect x="27" y="23.5" width="10" height="4" rx="1" fill="#0d0c0a" stroke="none"/><path d="M12 26v14M7 29.5v7M52 26v14M57 29.5v7"/></svg></figure><span class="sn">1</span><h3>מקליטים</h3><p>מצמידים את SUIT Dot לגב הטלפון ולוחצים על הכפתור בתחילת הפגישה.</p></li>
+        <li><figure class="ic" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M40 6H17a5 5 0 0 0-5 5v42a5 5 0 0 0 5 5h17" fill="#d9bf8c12"/><path d="M40 6l9 9v13"/><path d="M40 6v9h9"/><path d="M20 22h20M20 30h20M20 38h11"/><path d="M36 57l2.2-8.6L52 34.6l6.4 6.4-13.8 13.8z" fill="url(#gold)" stroke="none"/><path d="M49.4 37.2l6.4 6.4" stroke="#0d0c0a" stroke-width="1.6"/></svg></figure><span class="sn">2</span><h3>מקבלים טיוטה</h3><p>אחרי הפגישה מחכה סיכום עם הנחיות הלקוח, ההסכמות והמשימות להמשך.</p></li>
+        <li><figure class="ic" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M7 19a5 5 0 0 1 5-5h14l6 6h20a5 5 0 0 1 5 5v24a5 5 0 0 1-5 5H12a5 5 0 0 1-5-5z" fill="#d9bf8c12"/><path d="M7 26h50"/><circle cx="32" cy="39" r="10.5" fill="url(#gold)" stroke="none"/><path d="M27.2 39.2l3.3 3.3 6.4-6.6" stroke="#0d0c0a" stroke-width="2.4"/></svg></figure><span class="sn">3</span><h3>מאשרים לתיק</h3><p>אתה בודק, מתקן ומאשר. ללקוח לא נשלח דבר בלי החלטה נפרדת שלך.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- How it works, Plaud style: three columns, a big word and a line each, then a tall panel with what that step looks like -->
+  <section id="how">
+    <div class="wrap">
+      <div class="label">איך זה עובד</div>
+      <h2>מהפגישה לתיק, בשלושה צעדים.</h2>
+      <div class="how3">
+        <div class="hcol">
+          <h3>מקליטים</h3>
+          <p>לוחצים על הכפתור של SUIT Dot,<br>בפגישה או בדרך.</p>
+          <div class="hpanel hp1" aria-hidden="true"><div class="dwrap"><svg viewBox="0 0 100 158"><use href="#dot"/></svg><span class="press"></span></div></div>
+        </div>
+        <div class="hcol">
+          <h3>מסכמים</h3>
+          <p>SUIT MEMO מתמללת ומסכמת<br>לפי מה שחשוב בתיק.</p>
+          <div class="hpanel hp2" aria-hidden="true">
+            <div class="mrow"><span class="mic"><svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></span><span class="mtx"><b>הקלטה ותמלול</b><small>48 דק׳</small></span><span class="mwave"><i style="--h:.3"></i><i style="--h:.6"></i><i style="--h:.9"></i><i style="--h:.5"></i><i style="--h:1"></i><i style="--h:.4"></i><i style="--h:.7"></i><i style="--h:.35"></i><i style="--h:.85"></i><i style="--h:.5"></i><i style="--h:.95"></i><i style="--h:.3"></i><i style="--h:.6"></i><i style="--h:.45"></i><i style="--h:.8"></i><i style="--h:.3"></i></span></div>
+            <div class="msum">
+              <b class="mt">סיכום פגישה: יתרת התמורה</b>
+              <div class="chips"><span>היום 15:00</span><span>לוי נ׳ ארבל</span><span>2 משתתפים</span></div>
+              <div class="mblk"><b>הנחיות הלקוח</b><u style="--w:94%"></u><u style="--w:72%"></u></div>
+              <div class="mblk"><b>המשך טיפול</b><span class="tk">לקבל תדפיס בנק</span><span class="tk">להכין טבלת התאמה</span><span class="tk">טיוטת מכתב דרישה</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="hcol">
+          <h3>מאשרים</h3>
+          <p>אתה בודק ומאשר,<br>והתוצרים נכנסים לתיק.</p>
+          <div class="hpanel hp3" aria-hidden="true">
+            <div class="ask">הכן מזכר, מכתב דרישה ומשימות</div>
+            <div class="outs">
+              <div class="out"><svg viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span><b>מזכר לתיק</b><small>✓ נשמר בתיק</small></span></div>
+              <div class="out"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg><span><b>טיוטת מכתב דרישה</b><small>ממתינה לבדיקתך</small></span></div>
+              <div class="out"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2"/></svg><span><b>משימות ומועדים</b><small>3 משימות עם אחראי</small></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <small class="flag">נתוני דוגמה · תיק בדיוני</small>
+    </div>
+  </section>
+
+  <!-- How it works: the steps as a list, a large stage that shows the chosen step; advances on its own -->
+  <section id="howList" hidden>
+    <div class="wrap">
+      <div class="label">איך זה עובד</div>
+      <h2>מהפגישה לתיק, בשלושה צעדים.</h2>
+      <div class="xflow">
+        <div class="xsteps" role="tablist" aria-label="שלבי העבודה">
+          <button type="button" role="tab" data-img="assets/dot-spin-poster.jpg" data-fit="device" data-alt="SUIT Dot צמוד לגב טלפון"><span class="xbar"><i></i></span><b>מקליטים</b><span class="xd">מצמידים את SUIT Dot לגב הטלפון ולוחצים על הכפתור בתחילת הפגישה.</span></button>
+          <button type="button" role="tab" data-img="assets/summary.jpg" data-fit="screen" data-alt="מסך סיכום השיחה"><span class="xbar"><i></i></span><b>מקבלים טיוטה</b><span class="xd">אחרי הפגישה מחכה סיכום עם הנחיות הלקוח, ההסכמות והמשימות להמשך.</span></button>
+          <button type="button" role="tab" data-img="assets/control.jpg" data-fit="screen" data-alt="מרכז השליטה: שיחות שמחכות לאישור"><span class="xbar"><i></i></span><b>מאשרים לתיק</b><span class="xd">אתה בודק, מתקן ומאשר. ללקוח לא נשלח דבר בלי החלטה נפרדת שלך.</span></button>
+        </div>
+        <div class="xstage" data-fit="device"><div class="dotHero" aria-hidden="true"><span class="dglow"></span><svg class="dcard" viewBox="0 0 100 158"><use href="#dot"/></svg><span class="dshadow"></span></div><img id="xImg" src="assets/dot-spin-poster.jpg" alt="SUIT Dot צמוד לגב טלפון"></div>
+      </div>
+      <script>{const tabs=[...document.querySelectorAll('#how .xsteps button')],stage=document.querySelector('#how .xstage'),img=document.getElementById('xImg'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let at=0,timer=0,seen=false;const T=5200;const pick=(i,user)=>{at=i;clearTimeout(timer);tabs.forEach((t,k)=>{t.setAttribute('aria-selected',String(k===i));t.tabIndex=k===i?0:-1;t.classList.remove('run')});void tabs[i].offsetWidth;if(!still&&!user&&seen)tabs[i].classList.add('run');stage.dataset.fit=tabs[i].dataset.fit;img.classList.remove('in');void img.offsetWidth;img.src=tabs[i].dataset.img;img.alt=tabs[i].dataset.alt;img.classList.add('in');if(!still&&!user&&seen)timer=setTimeout(()=>pick((i+1)%tabs.length),T)};tabs.forEach((t,i)=>t.addEventListener('click',()=>pick(i,true)));if('IntersectionObserver' in window)new IntersectionObserver(([e])=>{seen=e.isIntersecting;if(seen)pick(at);else clearTimeout(timer)},{threshold:.35}).observe(stage);pick(0,true);}</script>
+    </div>
+  </section>
+
+  <!-- 3. The device -->
+  <section id="device" class="dark">
+    <div class="wrap">
+      <div class="devHead">
+        <div class="label">המכשיר</div>
+        <h2 dir="ltr" class="ltrHead">SUIT Dot</h2>
+        <p>כרטיס דק ללכידת שמע, שנצמד במגנט לגב הטלפון. לפגישות פנים אל פנים ולהכתבה.</p>
+      </div>
+      <div class="orbit" id="specs" role="group" aria-label="מפרט טכני. המפרט מתחלף מעצמו; מעבר עם העכבר או בחירה עוצרים על פריט">
+        <span class="halo" aria-hidden="true"><i></i></span>
+        <div class="side sR">
+          <button type="button" class="spec" data-mode="attach" aria-pressed="false"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/></svg></span><span class="stext"><small>הצמדה</small><b>מגנט לגב הטלפון</b><i>נצמד ומשתחרר ביד אחת.</i></span></button>
+          <button type="button" class="spec" data-mode="power" aria-pressed="false"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v8"/><path d="M7 7a7 7 0 1 0 10 0"/></svg></span><span class="stext"><small>הפעלה</small><b>כפתור בפס העליון</b><i>התחלה, עצירה, השהיה וחידוש נבדקו ביחידה פיזית.</i></span></button>
+          <button type="button" class="spec" data-mode="ble" aria-pressed="false"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 8 10 8-5 4V4l5 4-10 8"/></svg></span><span class="stext"><small>חיבור</small><b><span dir="ltr">Bluetooth Low Energy</span></b><i>מתחבר לאפליקציה בטלפון.</i></span></button>
+        </div>
+        <div class="d3" id="d3" data-mode="idle" aria-hidden="true">
+          <div class="shot">
+            <video id="spin" src="video/dot-spin.mp4" poster="assets/dot-spin-poster.jpg" width="600" height="1078" autoplay muted loop playsinline preload="metadata"></video>
+            <span class="grid3"></span>
+            <span class="gyro gBack"><i class="r r1"><u><b></b></u></i><i class="r r2"><u><b></b></u></i></span>
+            <span class="gyro gFront"><i class="r r1"><u><b></b></u></i><i class="r r2"><u><b></b></u></i></span>
+          </div>
+        </div>
+        <div class="side sL">
+          <button type="button" class="spec" data-mode="storage" aria-pressed="false"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 4v4M12 4v4M15 4v4"/></svg></span><span class="stext"><small>אחסון</small><b><span dir="ltr"><span id="memCount">59,634</span>MB</span> בקירוב</b><i>עותק נשמר בזיכרון המכשיר, לפי דיווח היחידה.</i></span></button>
+          <button type="button" class="spec" data-mode="buy" aria-pressed="false"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M3.5 10h17"/></svg></span><span class="stext"><small>רכישה</small><b>חד־פעמית</b><i>בנפרד מהמנוי.</i></span></button>
+          <button type="button" class="spec" data-mode="more" aria-pressed="false"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l2.5 2"/></svg></span><span class="stext"><small>בבדיקה</small><b>פרטים נוספים</b><i>מידות, סוללה, טעינה, תכולת האריזה ושיחות טלפון.</i></span></button>
+        </div>
+      </div>
+      <small class="caption devNote">הדמיה. תוחלף בצילום של יחידה ממותגת.</small>
+    </div>
+  </section>
+
+  <!-- 5. Tools: product screens on a horizontal track -->
+  <section id="toolsOld" style="padding-block:0">
+    <div class="hpin" id="hpin">
+      <div class="hstick">
+        <div class="wrap hhead">
+          <div>
+            <div class="label">כלי העבודה</div>
+            <h2>מהשיחה לעבודה בתיק.</h2>
+          </div>
+          <p class="intro">במקום להתחיל מדף ריק, כל שיחה מאושרת הופכת לתוצרים: סיכום, טיוטות מסמכים, משימות ומועדים. הכול במרכז שליטה אחד, ורק מה שאישרת נכנס לתיק.</p>
+        </div>
+        <div class="htrack" id="htrack" tabindex="0" role="group" aria-label="מסכי המוצר, גלילה אופקית">
+          <article class="hcard">
+            <div class="frame"><div class="chrome"><span dir="ltr">SUIT MEMO</span><span>מרכז השליטה</span></div><img src="assets/control.jpg" alt="מסך: מרכז השליטה" width="1920" height="1080" loading="lazy"></div>
+            <div class="hmeta"><b>01</b><div><h3>מרכז השליטה</h3><p>פותחים את יום העבודה ורואים אילו שיחות מחכות לאישור, לאיזה תיק הן שייכות ומה דורש החלטה.</p></div></div>
+          </article>
+          <article class="hcard">
+            <div class="frame"><div class="chrome"><span dir="ltr">SUIT MEMO</span><span>סיכום ותמלול</span></div><img src="assets/summary.jpg" alt="מסך: סיכום ותמלול" width="1920" height="1080" loading="lazy"></div>
+            <div class="hmeta"><b>02</b><div><h3>סיכום ותמלול</h3><p>הסיכום מחולק לפרקים, וכל פרק מפנה למקום שלו בתמלול. בודקים, עורכים ומאשרים לתיק.</p></div></div>
+          </article>
+          <article class="hcard">
+            <div class="frame"><div class="chrome"><span dir="ltr">SUIT MEMO</span><span>טיוטות משפטיות</span></div><img src="assets/document.jpg" alt="מסך: טיוטות משפטיות" width="1920" height="1080" loading="lazy"></div>
+            <div class="hmeta"><b>03</b><div><h3>טיוטות משפטיות</h3><p>מתוך השיחה המאושרת נוצרת טיוטת מכתב הדרישה. בודקים, מתקנים ושומרים בתיק.</p></div></div>
+          </article>
+          <article class="hcard">
+            <div class="frame"><div class="chrome"><span dir="ltr">SUIT MEMO</span><span>משימות ומועדים</span></div><img src="assets/tasks.jpg" alt="מסך: משימות ומועדים" width="1920" height="1080" loading="lazy"></div>
+            <div class="hmeta"><b>04</b><div><h3>משימות ומועדים</h3><p>“לקבל תדפיס בנק וטבלת התאמה” נכנסת לרשימה עם אחראי ומועד.</p></div></div>
+          </article>
+        </div>
+        <div class="wrap tnav"><button type="button" class="tprev" aria-label="המסך הקודם"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button><button type="button" class="tnext" aria-label="המסך הבא"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button></div>
+        <script>{const t=document.getElementById('htrack');const step=d=>{const c=t.querySelector('.hcard');const w=c?c.getBoundingClientRect().width+24:400;t.scrollBy({left:-d*w,behavior:'smooth'})};document.querySelector('#toolsOld .tnext').addEventListener('click',()=>step(1));document.querySelector('#toolsOld .tprev').addEventListener('click',()=>step(-1));t.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'){e.preventDefault();step(1)}if(e.key==='ArrowRight'){e.preventDefault();step(-1)}});}</script>
+        <div class="wrap hfoot">
+          <small class="flag">מסכי המוצר מתוך העיצוב המאושר · נתוני דוגמה</small>
+          <div class="hprog" aria-hidden="true"><span id="hcount">01 / 04</span><i><u id="hbar"></u></i></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tools, Plaud style: a list of features on one side, the screen of the chosen one on the other -->
+  <section id="toolsTabs" hidden>
+    <div class="wrap">
+      <div class="label">כלי העבודה</div>
+      <h2>מהשיחה לעבודה בתיק.</h2>
+      <div class="feat">
+        <div class="ftabs" role="tablist" aria-label="כלי העבודה">
+          <button type="button" role="tab" data-img="control" data-alt="מסך: מרכז השליטה"><b>מרכז השליטה</b><span>פותחים את היום ורואים אילו שיחות מחכות לאישור, לאיזה תיק הן שייכות ומה דורש החלטה.</span></button>
+          <button type="button" role="tab" data-img="summary" data-alt="מסך: סיכום ותמלול"><b>סיכום ותמלול</b><span>הסיכום מחולק לפרקים, וכל פרק מפנה למקום שלו בתמלול.</span></button>
+          <button type="button" role="tab" data-img="document" data-alt="מסך: טיוטות משפטיות"><b>טיוטות משפטיות</b><span>מתוך השיחה המאושרת נוצרת טיוטת מכתב, שאתה בודק ושומר בתיק.</span></button>
+          <button type="button" role="tab" data-img="tasks" data-alt="מסך: משימות ומועדים"><b>משימות ומועדים</b><span>מה שנאמר בפגישה נכנס לרשימה, עם אחראי ומועד.</span></button>
+        </div>
+        <div class="fview"><img id="featImg" src="assets/control.jpg" alt="מסך: מרכז השליטה" width="1920" height="1080" loading="lazy"></div>
+      </div>
+      <small class="flag">מסכי המוצר · נתוני דוגמה</small>
+      <script>{const tabs=[...document.querySelectorAll('#tools .ftabs button')],img=document.getElementById('featImg');const pick=i=>{tabs.forEach((t,k)=>{t.setAttribute('aria-selected',String(k===i));t.tabIndex=k===i?0:-1});img.classList.remove('in');void img.offsetWidth;img.src='assets/'+tabs[i].dataset.img+'.jpg';img.alt=tabs[i].dataset.alt;img.classList.add('in')};tabs.forEach((t,i)=>{t.addEventListener('click',()=>pick(i));t.addEventListener('keydown',e=>{const d=e.key==='ArrowDown'||e.key==='ArrowLeft'?1:e.key==='ArrowUp'||e.key==='ArrowRight'?-1:0;if(d){e.preventDefault();const n=(i+d+tabs.length)%tabs.length;pick(n);tabs[n].focus()}})});pick(0);}</script>
+    </div>
+  </section>
+
+  <!-- 6. Firms -->
+  <section id="firm" class="band">
+    <div class="wrap duo">
+      <div>
+        <div class="label">לבעלי משרדים ולשותפים</div>
+        <h2>התיק במרכז, הצוות בתמונה.</h2>
+        <p>המערכת מאורגנת סביב התיק של הלקוח. כל עורך דין מצרף לתיק את תוצרי השיחה שתיעד ואישר, וכך נוצר תיק חי שמרכז את עבודת הצוות.</p>
+        <p>ב״עדכוני המשרד״ רואים איזו שיחה נוספה, לאיזה תיק ומי שוחח עם הלקוח. בפורטל הלקוח נשמרים רק העדכונים שאישרת לשיתוף.</p>
+      </div>
+      <div>
+        <div class="pills" data-switch="office" role="group" aria-label="בחירת תצוגה"><button type="button">עדכוני המשרד</button><button type="button">פורטל הלקוח</button></div>
+        <div class="frame"><img id="officeImg" src="assets/office.jpg" alt="מסך: ציר הפעילות בתיק" width="1920" height="1080" loading="lazy"></div>
+        <p id="officeCaption" class="caption"></p>
+        <small class="flag">מסכי המוצר מתוך העיצוב המאושר · ערוצי השליחה וההרשאות באימות</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Time -->
+
+  <!-- Security: a glass card on a fluted backdrop, four principles taken from what the product already promises -->
+  <section id="security">
+    <div class="wrap sgrid">
+      <div class="scard">
+        <div class="label">חיסיון ואבטחת מידע</div>
+        <h2>חיסיון עורך דין–לקוח, כחלק מהשיטה.</h2>
+        <p>SUIT נבנתה לעבודה משפטית. התיעוד שייך לתיק, וההחלטה מה נכנס אליו ומה יוצא ממנו נשארת אצל עורך הדין.</p>
+        <a class="btn" href="#faq">שאלות על אבטחת מידע</a>
+      </div>
+      <ul class="seals">
+        <li><span class="seal"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>אתה מאשר כל מילה</b><small>סיכום נכנס לתיק רק אחרי שבדקת ואישרת.</small></li>
+        <li><span class="seal"><svg viewBox="0 0 24 24"><path d="M4 12h10M10 8l4 4-4 4"/><path d="M18 5v14"/></svg></span><b>שיתוף בנפרד</b><small>אישור לתיק לא שולח דבר ללקוח. מה, למי ובאיזה ערוץ, אתה מחליט.</small></li>
+        <li><span class="seal"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></span><b>הרשאות לפי תיק</b><small>במשרד קובעים מי צופה בתיעוד, מי מכין עדכונים ומי שולח.</small></li>
+        <li><span class="seal"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M10 7v3M14 7v3"/></svg></span><b>עותק במכשיר</b><small>ההקלטה נשמרת גם בזיכרון של SUIT Dot.</small></li>
+      </ul>
+    </div>
+    <div class="wrap"><small class="flag">פרטי ההצפנה, מקום אחסון המידע וההסמכות יתווספו כאן לאחר אימות מול SUIT</small></div>
+  </section>
+
+  <!-- Reviews: three quote cards. Slots only; real quotes from lawyers go here before launch -->
+  <section id="reviews" hidden>
+    <div class="wrap">
+      <div class="label">מהשטח</div>
+      <h2>עורכי דין מספרים.</h2>
+      <div class="quotes">
+        <figure class="q"><blockquote>כאן ייכנס ציטוט של עורך דין שעובד עם SUIT, במילים שלו.</blockquote><figcaption><span class="av">ש</span><span><b>שם ושם משפחה</b><small>תפקיד, שם המשרד</small></span></figcaption></figure>
+        <figure class="q"><blockquote>כאן ייכנס ציטוט של שותף או מנהל משרד על העבודה עם הצוות.</blockquote><figcaption><span class="av">ש</span><span><b>שם ושם משפחה</b><small>תפקיד, שם המשרד</small></span></figcaption></figure>
+        <figure class="q"><blockquote>כאן ייכנס ציטוט של עורך דין עצמאי על הזמן שחוזר אליו.</blockquote><figcaption><span class="av">ש</span><span><b>שם ושם משפחה</b><small>תפקיד, שם המשרד</small></span></figcaption></figure>
+      </div>
+      <small class="flag">מקומות לציטוטים אמיתיים · להשלמה לפני פרסום</small>
+    </div>
+  </section>
+
+  <!-- 9. Pricing -->
+  <section id="pricing">
+    <div class="wrap">
+      <div class="priceHead">
+        <div class="label">תמחור</div>
+        <h2><span>מסלולי</span> <b dir="ltr">SUIT MEMO</b></h2>
+        <p>מחיר חודשי לפני מע״מ. SUIT Dot נרכש בנפרד.</p>
+        <small class="flag">טיוטת תמחור · כל הפרמטרים לעדכון ולאימות</small>
+      </div>
+      <div class="plans" id="plans"></div>
+      <div class="strip">
+        <b dir="ltr">SUIT Dot</b>
+        <span>מכשיר לכידת השמע. רכישה חד־פעמית בנפרד מהמנוי, כ־600 ₪ (מחיר עבודה בלבד).</span>
+        <a href="#device">למפרט המכשיר ←</a>
+      </div>
+      <div class="gain" id="gain">
+        <h3>מה היית עושה עם עוד שעתיים ביום?</h3>
+        <div class="gsum" aria-label="שעתיים ביום כפול 20 ימי עבודה הן 40 שעות בחודש">
+          <div class="gcell"><b>2</b><span>שעות ביום</span></div>
+          <i aria-hidden="true">×</i>
+          <div class="gcell"><b>20</b><span>ימי עבודה</span></div>
+          <i aria-hidden="true">=</i>
+          <div class="gcell gbig"><b id="gainNum">40</b><span>שעות בחודש</span></div>
+        </div>
+        <p>המזכר אחרי הפגישה, העדכון שהבטחת ללקוח, המשימות שצריך לרשום: <b>SUIT מכינה את כולם לבדיקתך</b>, והזמן שלך חוזר לעבודה המשפטית.</p>
+        <div class="gcta">
+          <a class="gbtn" href="#demo">לתאם הדגמה על תיק לדוגמה <span aria-hidden="true">←</span></a>
+          <a class="glink" href="#faq">יש לי שאלות קודם</a>
+        </div>
+        <ul class="gvows"><li>בלי פרטי לקוחות</li><li>בלי התחייבות</li><li>אתה מאשר כל מילה</li></ul>
+        <small>תרחיש להמחשה, לא חיסכון מדוד.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. FAQ -->
+  <section id="faq" class="band">
+    <div class="wrap narrow">
+      <div class="label">שאלות ותשובות</div>
+      <h2>לפני שמתחילים</h2>
+      <div id="questions"></div>
+      <small class="flag">שאלות לדוגמה · לניסוח ולאימות לפני פרסום</small>
+    </div>
+  </section>
+
+  <!-- 11. Demo + film -->
+  <section id="demo">
+    <div class="wrap">
+      <div class="demoGrid">
+        <div class="brief">
+          <div class="label">הדגמה למשרד</div>
+          <h2>נראה לכם איך SUIT עובדת במשרד שלכם.</h2>
+          <p class="bintro">פגישה עם שותף או מנהל המשרד, על תיק לדוגמה ובלי פרטי לקוחות. על מה נעבור:</p>
+          <dl class="agenda">
+            <div><dt>זרימת העבודה</dt><dd>מהפגישה עם הלקוח ועד סיכום מאושר בתיק.</dd></div>
+            <div><dt>צוותים והרשאות</dt><dd>תיקים משותפים, עדכוני המשרד ופורטל הלקוח.</dd></div>
+            <div><dt>מסלול ותמחור</dt><dd>לפי מספר המשתמשים ומבנה המשרד.</dd></div>
+          </dl>
+        </div>
+        <div class="live" id="live" aria-hidden="true" hidden>
+          <div class="lwave"><span class="lrec"><em></em>שיחה מוקלטת</span><div class="lbars"><i style="--h:20;--t:0"></i><i style="--h:70;--t:9"></i><i style="--h:47;--t:7"></i><i style="--h:73;--t:5"></i><i style="--h:64;--t:3"></i><i style="--h:24;--t:1"></i><i style="--h:71;--t:10"></i><i style="--h:45;--t:8"></i><i style="--h:87;--t:6"></i><i style="--h:56;--t:4"></i><i style="--h:32;--t:2"></i><i style="--h:76;--t:0"></i><i style="--h:47;--t:9"></i><i style="--h:86;--t:7"></i><i style="--h:52;--t:5"></i><i style="--h:44;--t:3"></i><i style="--h:66;--t:1"></i><i style="--h:53;--t:10"></i><i style="--h:89;--t:8"></i><i style="--h:52;--t:6"></i><i style="--h:41;--t:4"></i><i style="--h:79;--t:2"></i><i style="--h:44;--t:0"></i><i style="--h:96;--t:9"></i><i style="--h:56;--t:7"></i><i style="--h:42;--t:5"></i><i style="--h:77;--t:3"></i><i style="--h:58;--t:1"></i><i style="--h:88;--t:10"></i><i style="--h:64;--t:8"></i><i style="--h:47;--t:6"></i><i style="--h:79;--t:4"></i><i style="--h:57;--t:2"></i><i style="--h:23;--t:0"></i><i style="--h:76;--t:9"></i><i style="--h:37;--t:7"></i><i style="--h:85;--t:5"></i><i style="--h:60;--t:3"></i><i style="--h:23;--t:1"></i><i style="--h:73;--t:10"></i><i style="--h:50;--t:8"></i><i style="--h:76;--t:6"></i><i style="--h:67;--t:4"></i><i style="--h:27;--t:2"></i></div></div>
+          <span class="lflow"><i></i></span>
+          <div class="lsum">
+            <div class="lhead"><b>סיכום שיחה</b><small>תיק לדוגמה</small></div>
+            <div class="lrow" style="--d:0"><b>עיקרי השיחה</b><u style="--w:92%;--k:0"></u><u style="--w:78%;--k:1"></u><u style="--w:56%;--k:2"></u></div>
+            <div class="lrow" style="--d:1"><b>הנחיות הלקוח</b><u style="--w:84%;--k:0"></u><u style="--w:62%;--k:1"></u></div>
+            <div class="lrow" style="--d:2"><b>משימות להמשך טיפול</b><u style="--w:70%;--k:0"></u><u style="--w:88%;--k:1"></u><u style="--w:44%;--k:2"></u></div>
+            <span class="lstamp"><svg viewBox="0 0 16 16"><path d="M3 8.5l3.2 3.2L13 5"/></svg>אושר לתיק</span>
+          </div>
+          <small class="caption">הדמיה</small>
+        </div>
+        <form id="request" class="askCard" novalidate>
+          <h3>תיאום הדגמה</h3>
+          <p class="formSub">נחזור אליך לתיאום מועד.</p>
+          <label for="name">שם מלא<input id="name" name="name" autocomplete="name" required></label>
+          <label for="email">דוא״ל<input id="email" name="email" type="email" autocomplete="email" required></label>
+          <label for="firm">שם המשרד<input id="firm" name="firm" autocomplete="organization"></label>
+          <label for="size">מספר עורכי הדין במשרד<select id="size" name="size"><option value="">בחירה</option><option>1–5</option><option>6–20</option><option>21–50</option><option>מעל 50</option></select></label>
+          <button class="btn" type="submit">תיאום הדגמה</button>
+          <ul class="vows"><li>על תיק לדוגמה</li><li>בלי פרטי לקוחות</li><li>בלי התחייבות</li></ul>
+          <p id="formNote" role="status" class="caption">טופס המחשה מקומי · אין לשלוח פרטי לקוחות</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <img src="assets/suit-wordmark-dark.png" alt="SUIT Legal·Tech" width="130" height="57">
+  <span lang="en" dir="ltr">Be Your Best Lawyer</span>
+  <span>טיוטת פיתוח פנימית · דצמבר 2026</span>
+</footer>
+
+<script src="vendor/lenis.min.js"></script>
+<script src="data.js"></script>
+<script src="app.js?v=1530"></script>
+
+</body></html>
